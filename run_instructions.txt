@@ -1,0 +1,1 @@
+Start Ollama with `ollama serve` and ensure model is pulled with `ollama pull mistral`. Then run `streamlit run app.py`.
